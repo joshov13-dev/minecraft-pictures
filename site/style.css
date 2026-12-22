@@ -1,0 +1,84 @@
+/* Hallmark v2.0.0 | custom: the inventory screen | job: browse and download | signature: the hotbar of project icons under the game view */
+/* critique: the author's own brand (#121614, #A1E44D, white); lime for the logo and the actions only; colour comes from the pictures */
+@font-face { font-family: "Barlow"; src: url(barlow.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Atkinson Next"; src: url(atk.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+:root {
+  --panel: #121614; --light: #3b4640; --shade: #2b332f; --slot: #1f2622; --slot-dark: #060807; --slot-over: #35423a;
+  --ink: #f4f7f1; --soft: #b3bdb5; --edge: #060807; --go: #a1e44d; --go-light: #d2f7a0; --go-dark: #5f9420; --go-over: #b7f069; --on-go: #121614;
+  --display: "Barlow", "Bahnschrift", sans-serif; --body: "Atkinson Next", "Segoe UI", sans-serif;
+  --px: 4px; --gap: clamp(20px, 3vw, 40px);
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { overflow-x: clip; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body { background: var(--panel); color: var(--ink); font: 400 18px/1.5 var(--body); }
+img { display: block; width: 100%; height: auto; }
+.wrap { width: min(1240px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1; letter-spacing: -.01em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 img { width: min(620px, 100%); }
+h2 { font-size: clamp(44px, 5vw, 68px); }
+h3 { font-size: 30px; }
+a { color: var(--ink); text-underline-offset: 4px; }
+:focus-visible { outline: 4px solid var(--go); outline-offset: 4px; }
+
+.top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px var(--gap); align-items: center; padding: 32px 0; }
+.top div { max-width: 340px; }
+.top p { margin-bottom: 12px; font-size: 20px; line-height: 1.35; }
+
+.button { display: inline-block; padding: 12px 20px; background: var(--go); color: var(--on-go); font: 700 20px/1 var(--display); text-decoration: none;
+  box-shadow: inset var(--px) var(--px) var(--go-light), inset calc(-1 * var(--px)) calc(-1 * var(--px)) var(--go-dark), 0 0 0 var(--px) var(--edge); margin: var(--px); }
+.button:hover { background: var(--go-over); }
+.button:active { box-shadow: inset var(--px) var(--px) var(--go-dark), inset calc(-1 * var(--px)) calc(-1 * var(--px)) var(--go-light), 0 0 0 var(--px) var(--edge); }
+
+/* the view of the game, with the hotbar where the game has it */
+.view { position: relative; }
+.view > img { height: clamp(300px, 72vh, 760px); object-fit: cover; object-position: 45% 60%; }
+.hotbar { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; padding: 0; list-style: none; background: var(--edge); border: var(--px) solid var(--edge); }
+.hotbar a { display: block; width: clamp(50px, 5.6vw, 76px); padding: 8px; background: var(--slot);
+  box-shadow: inset var(--px) var(--px) var(--slot-dark), inset calc(-1 * var(--px)) calc(-1 * var(--px)) var(--light); }
+.hotbar a:hover { background: var(--slot-over); }
+.hotbar a:focus-visible { outline-color: var(--go); outline-offset: 0; position: relative; }
+
+section { padding-top: clamp(64px, 8vw, 112px); }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 12px var(--gap); align-items: end; margin-bottom: 36px; }
+.shot { background: var(--slot); padding: var(--px); box-shadow: inset var(--px) var(--px) var(--slot-dark), inset calc(-1 * var(--px)) calc(-1 * var(--px)) var(--light); }
+.shot img { padding: var(--px); object-fit: cover; }
+
+.mods { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 56px var(--gap); }
+.mods article { grid-column: span 5; }
+.mods .wide { grid-column: span 7; }
+.mods .shot img { height: clamp(220px, 26vw, 340px); }
+.name { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 0 12px; align-items: center; margin: 16px 0 8px; }
+article p { max-width: 46ch; }
+.get { display: inline-block; margin-top: 4px; padding: 8px 0; font-weight: 650; white-space: nowrap; }
+.get { text-decoration-color: var(--go); text-decoration-thickness: 2px; }
+.get:hover { color: var(--go); }
+
+.look { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--gap); align-items: end; }
+.look h2 { margin: 12px 0; }
+.look .button { margin-top: 20px; }
+.look .name-icon { width: 76px; }
+
+.packs { list-style: none; padding: 0; border-top: var(--px) solid var(--shade); }
+.packs li { display: grid; grid-template-columns: minmax(0, 260px) 60px minmax(0, 1fr) minmax(0, 190px) auto; gap: 8px 24px; align-items: center; padding: 20px 0; border-bottom: var(--px) solid var(--shade); }
+.packs .shot img { height: 124px; }
+.packs p { margin-top: 4px; }
+.packs small { font-size: 17px; color: var(--soft); }
+
+footer { margin-top: clamp(72px, 9vw, 120px); padding: 40px 0 56px; border-top: var(--px) solid var(--shade); }
+footer p { max-width: 62ch; font-size: 16px; color: var(--soft); }
+footer .button { margin-bottom: 24px; }
+
+@media (max-width: 900px) {
+  .top, .intro, .look { grid-template-columns: minmax(0, 1fr); }
+  .top div { max-width: none; }
+  .view > img { height: clamp(260px, 60vw, 460px); }
+  .mods article, .mods .wide { grid-column: 1 / -1; }
+  .hotbar { position: static; transform: none; flex-wrap: wrap; justify-content: center; border: 0; background: none; padding: 12px 20px 0; gap: 4px; }
+  .hotbar a { width: 56px; }
+  .packs li { grid-template-columns: 60px minmax(0, 1fr); }
+  .packs .shot { grid-column: 1 / -1; }
+  .packs .shot img { height: 190px; }
+  .packs small, .packs .get { grid-column: 2; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
