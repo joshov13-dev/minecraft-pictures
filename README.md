@@ -34,5 +34,5 @@ Every mod runs on Minecraft 1.20.1 to 26.4.1, with Fabric, NeoForge or Forge.
 | <img src="site/client-enhancements-icon.png" width="48" alt=""> | **[Client Enhancements](https://www.curseforge.com/minecraft/modpacks/client-enhancements)** | More FPS and fewer bugs, on any server. |
 | <img src="site/needed-essentials-icon.png" width="48" alt=""> | **[Needed Essentials](https://www.curseforge.com/minecraft/modpacks/needed-essentials)** | The mods I install every time, in one click. |
 
-All rights reserved. Mod icons in the pack pictures belong to their authors; the fonts are under the SIL Open Font License.
+All rights reserved: [what you can and can't do](https://joshov13-dev.github.io/minecraft-pictures/licence/). Mod icons in the pack pictures belong to their authors; the fonts are under the SIL Open Font License.
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.

@@ -65,12 +65,23 @@ article p { max-width: 46ch; }
 .packs p { margin-top: 4px; }
 .packs small { font-size: 17px; color: var(--soft); }
 
+.home { width: min(340px, 100%); }
+.terms h1 { font-size: clamp(56px, 8vw, 104px); margin-top: 32px; }
+.terms h2 { font-size: 34px; margin-bottom: 16px; }
+.terms .lead { max-width: 40ch; margin-top: 16px; font-size: 24px; line-height: 1.35; }
+.terms section { padding-top: 56px; max-width: 64ch; }
+.terms section p + p { margin-top: 12px; }
+.terms a { text-decoration-color: var(--go); }
+.rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--gap); }
+.rules ul { padding: 0; list-style: none; border-top: var(--px) solid var(--shade); }
+.rules li { padding: 16px 0; border-bottom: var(--px) solid var(--shade); }
+
 footer { margin-top: clamp(72px, 9vw, 120px); padding: 40px 0 56px; border-top: var(--px) solid var(--shade); }
 footer p { max-width: 62ch; font-size: 16px; color: var(--soft); }
 footer .button { margin-bottom: 24px; }
 
 @media (max-width: 900px) {
-  .top, .intro, .look { grid-template-columns: minmax(0, 1fr); }
+  .top, .intro, .look, .rules { grid-template-columns: minmax(0, 1fr); }
   .top div { max-width: none; }
   .view > img { height: clamp(260px, 60vw, 460px); }
   .mods article, .mods .wide { grid-column: 1 / -1; }
