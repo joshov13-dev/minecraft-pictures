@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-scene="site/scene.js?v=4a0ce09e0d">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,120 +8,165 @@
 <meta property="og:title" content="JustJosh99: Minecraft mods and modpacks">
 <meta property="og:description" content="Minecraft mods, modpacks and a texture pack by JustJosh99.">
 <meta property="og:image" content="https://joshov13-dev.github.io/minecraft-pictures/site/share.png">
+<meta name="theme-color" content="#121614">
 <link rel="canonical" href="https://joshov13-dev.github.io/minecraft-pictures/">
 <link rel="icon" href="site/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site/style.css">
+<link rel="stylesheet" href="site/style.css?v=74b53f4f9f">
+<script type="module" src="site/page.js?v=90a4628107"></script>
 </head>
-<body>
-<header>
-  <div class="wrap top">
-    <h1><img src="site/logo.svg" width="925" height="224" alt="JustJosh99"></h1>
-    <div><p>I make Minecraft mods, modpacks and a texture pack.</p><a class="button" href="#mods">See the mods</a></div>
-  </div>
-  <div class="view">
-    <img src="site/view.jpg" width="1920" height="767" alt="A medieval alchemist's room in Minecraft, drawn with the Hearthwood texture pack">
-    <ul class="hotbar" aria-label="All projects"><li><a href="#village-standing" title="Village Standing"><img src="site/village-standing-icon.png" width="64" height="64" alt="Village Standing"></a></li><li><a href="#pipewright" title="Pipewright"><img src="site/pipewright-icon.png" width="64" height="64" alt="Pipewright"></a></li><li><a href="#blockbyte-exchange" title="BlockByte Exchange"><img src="site/blockbyte-exchange-icon.png" width="64" height="64" alt="BlockByte Exchange"></a></li><li><a href="#worldledger" title="WorldLedger"><img src="site/worldledger-icon.png" width="64" height="64" alt="WorldLedger"></a></li><li><a href="#chestwright" title="Chestwright"><img src="site/chestwright-icon.png" width="64" height="64" alt="Chestwright"></a></li><li><a href="#key-atlas" title="Key Atlas"><img src="site/key-atlas-icon.png" width="64" height="64" alt="Key Atlas"></a></li><li><a href="#hearthwood" title="Hearthwood"><img src="site/hearthwood-icon.png" width="64" height="64" alt="Hearthwood"></a></li><li><a href="#overhaul-2-0" title="OverHaul 2.0"><img src="site/overhaul-2-0-icon.png" width="64" height="64" alt="OverHaul 2.0"></a></li><li><a href="#0verhaul" title="0verHaul"><img src="site/0verhaul-icon.png" width="64" height="64" alt="0verHaul"></a></li><li><a href="#vanilla-with-sprinkles" title="Vanilla With Sprinkles"><img src="site/vanilla-with-sprinkles-icon.png" width="64" height="64" alt="Vanilla With Sprinkles"></a></li><li><a href="#better-2gether" title="Better 2Gether"><img src="site/better-2gether-icon.png" width="64" height="64" alt="Better 2Gether"></a></li><li><a href="#client-enhancements" title="Client Enhancements"><img src="site/client-enhancements-icon.png" width="64" height="64" alt="Client Enhancements"></a></li><li><a href="#needed-essentials" title="Needed Essentials"><img src="site/needed-essentials-icon.png" width="64" height="64" alt="Needed Essentials"></a></li></ul>
-  </div>
+<body class="home">
+<canvas id="stage" aria-hidden="true"></canvas>
+<header class="hero" data-stop="0">
+  <img class="view" src="site/view.jpg" width="1920" height="767" alt="A medieval alchemist's room in Minecraft, drawn with the Hearthwood texture pack">
+  <h1><img src="site/logo.svg" width="925" height="224" alt="JustJosh99"></h1>
+  <div class="say"><p>I make Minecraft mods, modpacks and a texture pack.</p><a class="button" href="#mods">See the mods</a></div>
 </header>
-<main class="wrap">
+<nav class="hotbar" aria-label="All projects">
+  <ul>
+    <li><a href="#village-standing" title="Village Standing"><img src="site/village-standing-icon.png" width="64" height="64" alt="Village Standing"></a></li>
+    <li><a href="#pipewright" title="Pipewright"><img src="site/pipewright-icon.png" width="64" height="64" alt="Pipewright"></a></li>
+    <li><a href="#blockbyte-exchange" title="BlockByte Exchange"><img src="site/blockbyte-exchange-icon.png" width="64" height="64" alt="BlockByte Exchange"></a></li>
+    <li><a href="#worldledger" title="WorldLedger"><img src="site/worldledger-icon.png" width="64" height="64" alt="WorldLedger"></a></li>
+    <li><a href="#chestwright" title="Chestwright"><img src="site/chestwright-icon.png" width="64" height="64" alt="Chestwright"></a></li>
+    <li><a href="#key-atlas" title="Key Atlas"><img src="site/key-atlas-icon.png" width="64" height="64" alt="Key Atlas"></a></li>
+    <li><a href="#hearthwood" title="Hearthwood"><img src="site/hearthwood-icon.png" width="64" height="64" alt="Hearthwood"></a></li>
+    <li><a href="#overhaul-2-0" title="OverHaul 2.0"><img src="site/overhaul-2-0-icon.png" width="64" height="64" alt="OverHaul 2.0"></a></li>
+    <li><a href="#0verhaul" title="0verHaul"><img src="site/0verhaul-icon.png" width="64" height="64" alt="0verHaul"></a></li>
+    <li><a href="#vanilla-with-sprinkles" title="Vanilla With Sprinkles"><img src="site/vanilla-with-sprinkles-icon.png" width="64" height="64" alt="Vanilla With Sprinkles"></a></li>
+    <li><a href="#better-2gether" title="Better 2Gether"><img src="site/better-2gether-icon.png" width="64" height="64" alt="Better 2Gether"></a></li>
+    <li><a href="#client-enhancements" title="Client Enhancements"><img src="site/client-enhancements-icon.png" width="64" height="64" alt="Client Enhancements"></a></li>
+    <li><a href="#needed-essentials" title="Needed Essentials"><img src="site/needed-essentials-icon.png" width="64" height="64" alt="Needed Essentials"></a></li>
+  </ul>
+</nav>
+<main>
   <section id="mods">
     <div class="intro"><h2>Mods</h2><p>Every mod runs on Minecraft 1.20.1 to 26.4.1, with Fabric, NeoForge or Forge.</p></div>
-    <div class="mods">
-      <article id="village-standing" class="wide">
+    <article id="village-standing" class="stop" data-stop="1">
+      <div class="panel">
         <div class="shot"><img src="site/village-standing.jpg" width="1100" height="594" alt="Village Standing in the game" loading="lazy"></div>
-        <div class="name"><img src="site/village-standing-icon.png" width="52" height="52" alt=""><h3>Village Standing</h3></div>
-        <p>Villagers remember how you treat them. Be kind for cheap trades, or get chased by golems.</p>
-        <a class="get" href="https://www.curseforge.com/minecraft/mc-mods/village-standing" aria-label="Village Standing on CurseForge">CurseForge</a>
-      </article>
-      <article id="pipewright">
+        <div class="about">
+          <div class="name"><img src="site/village-standing-icon.png" width="56" height="56" alt=""><h3>Village Standing</h3></div>
+          <p>Villagers remember how you treat them. Be kind for cheap trades, or get chased by golems.</p>
+          <a class="button" href="https://www.curseforge.com/minecraft/mc-mods/village-standing" aria-label="Village Standing on CurseForge">CurseForge</a>
+        </div>
+      </div>
+    </article>
+    <article id="pipewright" class="stop left" data-stop="2">
+      <div class="panel">
         <div class="shot"><img src="site/pipewright.jpg" width="1100" height="594" alt="Pipewright in the game" loading="lazy"></div>
-        <div class="name"><img src="site/pipewright-icon.png" width="52" height="52" alt=""><h3>Pipewright</h3></div>
-        <p>Machines, a quarry and pipes you can see your items travel through.</p>
-        <a class="get" href="https://www.curseforge.com/minecraft/mc-mods/pipewright" aria-label="Pipewright on CurseForge">CurseForge</a>
-      </article>
-      <article id="blockbyte-exchange">
+        <div class="about">
+          <div class="name"><img src="site/pipewright-icon.png" width="56" height="56" alt=""><h3>Pipewright</h3></div>
+          <p>Machines, a quarry and pipes you can see your items travel through.</p>
+          <a class="button" href="https://www.curseforge.com/minecraft/mc-mods/pipewright" aria-label="Pipewright on CurseForge">CurseForge</a>
+        </div>
+      </div>
+    </article>
+    <article id="blockbyte-exchange" class="stop" data-stop="3">
+      <div class="panel">
         <div class="shot"><img src="site/blockbyte-exchange.jpg" width="1100" height="594" alt="BlockByte Exchange in the game" loading="lazy"></div>
-        <div class="name"><img src="site/blockbyte-exchange-icon.png" width="52" height="52" alt=""><h3>BlockByte Exchange</h3></div>
-        <p>Build mining rigs, power them and sell the coins at the right moment. Game money only.</p>
-        <a class="get" href="https://www.curseforge.com/minecraft/mc-mods/blockbyte-exchange" aria-label="BlockByte Exchange on CurseForge">CurseForge</a>
-      </article>
-      <article id="worldledger" class="wide">
+        <div class="about">
+          <div class="name"><img src="site/blockbyte-exchange-icon.png" width="56" height="56" alt=""><h3>BlockByte Exchange</h3></div>
+          <p>Build mining rigs, power them and sell the coins at the right moment. Game money only.</p>
+          <a class="button" href="https://www.curseforge.com/minecraft/mc-mods/blockbyte-exchange" aria-label="BlockByte Exchange on CurseForge">CurseForge</a>
+        </div>
+      </div>
+    </article>
+    <article id="worldledger" class="stop left" data-stop="4">
+      <div class="panel">
         <div class="shot"><img src="site/worldledger.jpg" width="1100" height="594" alt="WorldLedger in the game" loading="lazy"></div>
-        <div class="name"><img src="site/worldledger-icon.png" width="52" height="52" alt=""><h3>WorldLedger</h3></div>
-        <p>A journal that writes itself: places, chests, deaths and builds.</p>
-        <a class="get" href="https://www.curseforge.com/minecraft/mc-mods/worldledger" aria-label="WorldLedger on CurseForge">CurseForge</a>
-      </article>
-      <article id="chestwright" class="wide">
+        <div class="about">
+          <div class="name"><img src="site/worldledger-icon.png" width="56" height="56" alt=""><h3>WorldLedger</h3></div>
+          <p>A journal that writes itself: places, chests, deaths and builds.</p>
+          <a class="button" href="https://www.curseforge.com/minecraft/mc-mods/worldledger" aria-label="WorldLedger on CurseForge">CurseForge</a>
+        </div>
+      </div>
+    </article>
+    <article id="chestwright" class="stop" data-stop="5">
+      <div class="panel">
         <div class="shot"><img src="site/chestwright.jpg" width="1100" height="594" alt="Chestwright in the game" loading="lazy"></div>
-        <div class="name"><img src="site/chestwright-icon.png" width="52" height="52" alt=""><h3>Chestwright</h3></div>
-        <p>All your chests in one menu. No cables, no power, no disks.</p>
-        <a class="get" href="https://www.curseforge.com/minecraft/mc-mods/chestwright" aria-label="Chestwright on CurseForge">CurseForge</a>
-      </article>
-      <article id="key-atlas">
+        <div class="about">
+          <div class="name"><img src="site/chestwright-icon.png" width="56" height="56" alt=""><h3>Chestwright</h3></div>
+          <p>All your chests in one menu. No cables, no power, no disks.</p>
+          <a class="button" href="https://www.curseforge.com/minecraft/mc-mods/chestwright" aria-label="Chestwright on CurseForge">CurseForge</a>
+        </div>
+      </div>
+    </article>
+    <article id="key-atlas" class="stop left" data-stop="6">
+      <div class="panel">
         <div class="shot"><img src="site/key-atlas.jpg" width="1100" height="594" alt="Key Atlas in the game" loading="lazy"></div>
-        <div class="name"><img src="site/key-atlas-icon.png" width="52" height="52" alt=""><h3>Key Atlas</h3></div>
-        <p>Your controls as a picture of your keyboard, so clashes are easy to spot.</p>
-        <a class="get" href="https://www.curseforge.com/minecraft/mc-mods/key-atlas" aria-label="Key Atlas on CurseForge">CurseForge</a>
-      </article>
+        <div class="about">
+          <div class="name"><img src="site/key-atlas-icon.png" width="56" height="56" alt=""><h3>Key Atlas</h3></div>
+          <p>Your controls as a picture of your keyboard, so clashes are easy to spot.</p>
+          <a class="button" href="https://www.curseforge.com/minecraft/mc-mods/key-atlas" aria-label="Key Atlas on CurseForge">CurseForge</a>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section id="hearthwood" class="stop look" data-stop="7">
+    <div class="panel">
+      <div class="shot"><img src="site/hearthwood.jpg" width="1100" height="640" alt="Animals and monsters drawn in the Hearthwood style" loading="lazy"></div>
+      <div class="about">
+        <div class="name"><img src="site/hearthwood-icon.png" width="56" height="56" alt=""><h2>Hearthwood</h2></div>
+        <p>A warm, medieval texture pack. Every block, item and animal is redrawn at 128x.</p>
+        <a class="button" href="https://www.curseforge.com/minecraft/texture-packs/hearthwood">Get Hearthwood</a>
+      </div>
     </div>
   </section>
-  <section id="hearthwood" class="look">
-    <div class="shot"><img src="site/hearthwood.jpg" width="1100" height="640" alt="Animals and monsters drawn in the Hearthwood style" loading="lazy"></div>
-    <div><img class="name-icon" src="site/hearthwood-icon.png" width="76" height="76" alt=""><h2>Hearthwood</h2>
-      <p>A warm, medieval texture pack. Every block, item and animal is redrawn at 128x.</p>
-      <a class="button" href="https://www.curseforge.com/minecraft/texture-packs/hearthwood">Get Hearthwood</a></div>
-  </section>
-  <section id="packs">
-    <div class="intro"><h2>Modpacks</h2><p>Install them with the CurseForge app and press Play.</p></div>
-    <ul class="packs">
-      <li id="overhaul-2-0">
-        <div class="shot"><img src="site/overhaul-2-0.jpg" width="1100" height="594" alt="OverHaul 2.0 in the game" loading="lazy"></div>
-        <img src="site/overhaul-2-0-icon.png" width="60" height="60" alt="">
-        <div><h3>OverHaul 2.0</h3><p>Tech, magic and huge bosses, with quests to guide you.</p></div>
-        <small>Minecraft 26.3, NeoForge</small>
-        <a class="get" href="https://www.curseforge.com/minecraft/modpacks/overhaul-2" aria-label="OverHaul 2.0 on CurseForge">CurseForge</a>
-      </li>
-      <li id="0verhaul">
-        <div class="shot"><img src="site/0verhaul.jpg" width="1100" height="594" alt="0verHaul in the game" loading="lazy"></div>
-        <img src="site/0verhaul-icon.png" width="60" height="60" alt="">
-        <div><h3>0verHaul</h3><p>The big one: 340 mods in one world.</p></div>
-        <small>Minecraft 1.21.1, NeoForge</small>
-        <a class="get" href="https://www.curseforge.com/minecraft/modpacks/overhaul-mc" aria-label="0verHaul on CurseForge">CurseForge</a>
-      </li>
-      <li id="vanilla-with-sprinkles">
-        <div class="shot"><img src="site/vanilla-with-sprinkles.jpg" width="1100" height="594" alt="Vanilla With Sprinkles in the game" loading="lazy"></div>
-        <img src="site/vanilla-with-sprinkles-icon.png" width="60" height="60" alt="">
-        <div><h3>Vanilla With Sprinkles</h3><p>Vanilla, but sweeter. Cooking, animals and quests.</p></div>
-        <small>Minecraft 26.3, Fabric</small>
-        <a class="get" href="https://www.curseforge.com/minecraft/modpacks/vws" aria-label="Vanilla With Sprinkles on CurseForge">CurseForge</a>
-      </li>
-      <li id="better-2gether">
-        <div class="shot"><img src="site/better-2gether.jpg" width="1100" height="594" alt="Better 2Gether in the game" loading="lazy"></div>
-        <img src="site/better-2gether-icon.png" width="60" height="60" alt="">
-        <div><h3>Better 2Gether</h3><p>For couples and friends who share a world.</p></div>
-        <small>Minecraft 26.3, NeoForge</small>
-        <a class="get" href="https://www.curseforge.com/minecraft/modpacks/better-2gether" aria-label="Better 2Gether on CurseForge">CurseForge</a>
-      </li>
-      <li id="client-enhancements">
-        <div class="shot"><img src="site/client-enhancements.jpg" width="1100" height="594" alt="Client Enhancements in the game" loading="lazy"></div>
-        <img src="site/client-enhancements-icon.png" width="60" height="60" alt="">
-        <div><h3>Client Enhancements</h3><p>More FPS and fewer bugs, on any server.</p></div>
-        <small>Minecraft 26.3, Fabric</small>
-        <a class="get" href="https://www.curseforge.com/minecraft/modpacks/client-enhancements" aria-label="Client Enhancements on CurseForge">CurseForge</a>
-      </li>
-      <li id="needed-essentials">
-        <div class="shot"><img src="site/needed-essentials.jpg" width="1100" height="594" alt="Needed Essentials in the game" loading="lazy"></div>
-        <img src="site/needed-essentials-icon.png" width="60" height="60" alt="">
-        <div><h3>Needed Essentials</h3><p>The mods I install every time, in one click.</p></div>
-        <small>Minecraft 26.3, Fabric</small>
-        <a class="get" href="https://www.curseforge.com/minecraft/modpacks/needed-essentials" aria-label="Needed Essentials on CurseForge">CurseForge</a>
-      </li>
-    </ul>
+  <section id="packs" class="stop left" data-stop="8">
+    <div class="panel">
+      <div class="title"><h2>Modpacks</h2><p>Install them with the CurseForge app and press Play.</p></div>
+      <ul class="packs">
+        <li id="overhaul-2-0">
+          <div class="shot"><img src="site/overhaul-2-0.jpg" width="1100" height="594" alt="OverHaul 2.0 in the game" loading="lazy"></div>
+          <div class="name"><img src="site/overhaul-2-0-icon.png" width="40" height="40" alt=""><h3>OverHaul 2.0</h3></div>
+          <p>Tech, magic and huge bosses, with quests to guide you.</p>
+          <small>Minecraft 26.3, NeoForge</small>
+          <a class="get" href="https://www.curseforge.com/minecraft/modpacks/overhaul-2" aria-label="OverHaul 2.0 on CurseForge">CurseForge</a>
+        </li>
+        <li id="0verhaul">
+          <div class="shot"><img src="site/0verhaul.jpg" width="1100" height="594" alt="0verHaul in the game" loading="lazy"></div>
+          <div class="name"><img src="site/0verhaul-icon.png" width="40" height="40" alt=""><h3>0verHaul</h3></div>
+          <p>The big one: 340 mods in one world.</p>
+          <small>Minecraft 1.21.1, NeoForge</small>
+          <a class="get" href="https://www.curseforge.com/minecraft/modpacks/overhaul-mc" aria-label="0verHaul on CurseForge">CurseForge</a>
+        </li>
+        <li id="vanilla-with-sprinkles">
+          <div class="shot"><img src="site/vanilla-with-sprinkles.jpg" width="1100" height="594" alt="Vanilla With Sprinkles in the game" loading="lazy"></div>
+          <div class="name"><img src="site/vanilla-with-sprinkles-icon.png" width="40" height="40" alt=""><h3>Vanilla With Sprinkles</h3></div>
+          <p>Vanilla, but sweeter. Cooking, animals and quests.</p>
+          <small>Minecraft 26.3, Fabric</small>
+          <a class="get" href="https://www.curseforge.com/minecraft/modpacks/vws" aria-label="Vanilla With Sprinkles on CurseForge">CurseForge</a>
+        </li>
+        <li id="better-2gether">
+          <div class="shot"><img src="site/better-2gether.jpg" width="1100" height="594" alt="Better 2Gether in the game" loading="lazy"></div>
+          <div class="name"><img src="site/better-2gether-icon.png" width="40" height="40" alt=""><h3>Better 2Gether</h3></div>
+          <p>For couples and friends who share a world.</p>
+          <small>Minecraft 26.3, NeoForge</small>
+          <a class="get" href="https://www.curseforge.com/minecraft/modpacks/better-2gether" aria-label="Better 2Gether on CurseForge">CurseForge</a>
+        </li>
+        <li id="client-enhancements">
+          <div class="shot"><img src="site/client-enhancements.jpg" width="1100" height="594" alt="Client Enhancements in the game" loading="lazy"></div>
+          <div class="name"><img src="site/client-enhancements-icon.png" width="40" height="40" alt=""><h3>Client Enhancements</h3></div>
+          <p>More FPS and fewer bugs, on any server.</p>
+          <small>Minecraft 26.3, Fabric</small>
+          <a class="get" href="https://www.curseforge.com/minecraft/modpacks/client-enhancements" aria-label="Client Enhancements on CurseForge">CurseForge</a>
+        </li>
+        <li id="needed-essentials">
+          <div class="shot"><img src="site/needed-essentials.jpg" width="1100" height="594" alt="Needed Essentials in the game" loading="lazy"></div>
+          <div class="name"><img src="site/needed-essentials-icon.png" width="40" height="40" alt=""><h3>Needed Essentials</h3></div>
+          <p>The mods I install every time, in one click.</p>
+          <small>Minecraft 26.3, Fabric</small>
+          <a class="get" href="https://www.curseforge.com/minecraft/modpacks/needed-essentials" aria-label="Needed Essentials on CurseForge">CurseForge</a>
+        </li>
+      </ul>
+    </div>
   </section>
 </main>
-<footer><div class="wrap">
-  <p>Made by JustJosh99. <a href="licence/">Licence: what you can and can't do with my projects</a></p>
-  <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
-</div></footer>
+<footer class="end" data-stop="9">
+  <div class="last">
+    <p class="made">Made by JustJosh99. <a href="licence/">Licence: what you can and can't do with my projects</a></p>
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </div>
+</footer>
 </body>
 </html>

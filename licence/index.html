@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-scene="../site/scene.js?v=4a0ce09e0d">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,50 +8,70 @@
 <meta property="og:title" content="Licence: JustJosh99's Minecraft projects">
 <meta property="og:description" content="What you can and can't do with JustJosh99's Minecraft mods, texture pack and modpacks.">
 <meta property="og:image" content="https://joshov13-dev.github.io/minecraft-pictures/site/share.png">
+<meta name="theme-color" content="#121614">
 <link rel="canonical" href="https://joshov13-dev.github.io/minecraft-pictures/licence/">
 <link rel="icon" href="../site/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../site/style.css">
+<link rel="stylesheet" href="../site/style.css?v=74b53f4f9f">
+<script type="module" src="../site/page.js?v=90a4628107"></script>
 </head>
-<body>
-<header class="wrap top">
-  <a class="home" href="../"><img src="../site/logo.svg" width="925" height="224" alt="JustJosh99, all projects"></a>
+<body class="terms">
+<canvas id="stage" data-scene="licence" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="back" href="../"><img src="../site/logo.svg" width="925" height="224" alt="JustJosh99, all projects"></a>
 </header>
-<main class="wrap terms">
-  <h1>Licence</h1>
-  <p class="lead">Play with my projects, put my mods in your modpack and show them in videos. Just don't take them or sell them.</p>
-  <div class="rules">
-    <section>
-      <h2>You can</h2>
-      <ul>
-        <li><strong>Use my mods and texture pack in any modpack that is free to download.</strong> You don't need to ask. Leave the files unchanged and let the pack download them from CurseForge or Modrinth.</li>
-        <li>Play with them, alone or with friends.</li>
-        <li>Show them in videos, streams, screenshots and reviews.</li>
-        <li>Make and share a resource pack that changes how a mod looks or sounds, without the mod's file or code in it.</li>
-      </ul>
-    </section>
-    <section>
-      <h2>You can't</h2>
-      <ul>
-        <li><strong>Take one of my projects and make it your own.</strong> That includes a renamed or edited copy, and using my code, textures or art in your own project.</li>
-        <li>Upload my files anywhere else.</li>
-        <li><strong>Sell anything of mine without a deal with me first.</strong> That includes paid downloads, paywalls and paid bundles.</li>
-      </ul>
-    </section>
+<nav class="hotbar" aria-label="On this page">
+  <ul>
+    <li><a href="../" title="All projects"><i><img src="../site/mark.svg" width="40" height="40" alt=""></i><span>All projects</span></a></li>
+    <li><a href="#can"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M8 1h2v1h-2zM7 2h3v1h-3zM6 3h3v1h-3zM0 4h2v1h-2zM5 4h3v1h-3zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h5v1h-5zM2 7h3v1h-3zM3 8h1v1h-1z"/></svg></i><span>You can</span></a></li>
+    <li><a href="#cant"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h2v1h-2zM7 1h2v1h-2zM1 2h3v1h-3zM6 2h3v1h-3zM2 3h6v1h-6zM3 4h4v1h-4zM3 5h4v1h-4zM2 6h6v1h-6zM1 7h3v1h-3zM6 7h3v1h-3zM1 8h2v1h-2zM7 8h2v1h-2z"/></svg></i><span>You can't</span></a></li>
+    <li><a href="#sell"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h4v1h-4zM1 1h8v1h-8zM1 2h3v1h-3zM6 2h3v1h-3zM0 3h3v1h-3zM4 3h2v1h-2zM7 3h3v1h-3zM0 4h3v1h-3zM4 4h6v1h-6zM0 5h3v1h-3zM4 5h6v1h-6zM0 6h3v1h-3zM4 6h2v1h-2zM7 6h3v1h-3zM1 7h3v1h-3zM6 7h3v1h-3zM1 8h8v1h-8zM3 9h4v1h-4z"/></svg></i><span>Want to sell something?</span></a></li>
+    <li><a href="#small-print"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 0h8v1h-8zM1 1h1v1h-1zM8 1h1v1h-1zM1 2h1v1h-1zM3 2h4v1h-4zM8 2h1v1h-1zM1 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM3 4h4v1h-4zM8 4h1v1h-1zM1 5h1v1h-1zM8 5h1v1h-1zM1 6h1v1h-1zM3 6h2v1h-2zM8 6h1v1h-1zM1 7h1v1h-1zM8 7h1v1h-1zM1 8h1v1h-1zM8 8h1v1h-1zM1 9h8v1h-8z"/></svg></i><span>The small print</span></a></li>
+  </ul>
+</nav>
+<main>
+  <div class="hero" data-stop="0">
+    <h1>Licence</h1>
+    <p class="lead">Play with my projects, put my mods in your modpack and show them in videos. Just don't take them or sell them.</p>
   </div>
-  <section>
-    <h2>Want to sell something?</h2>
-    <p>Ask me first. You need my written permission, and a percentage of the money goes to me. We agree on the percentage before you start.</p>
-    <p>Send me a message on <a href="https://www.curseforge.com/minecraft/mc-mods/village-standing">CurseForge</a>.</p>
+  <section id="can" class="stop yes" data-stop="1">
+    <div class="panel">
+      <h2>You can</h2>
+      <ul class="rules">
+        <li class="key"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M8 1h2v1h-2zM7 2h3v1h-3zM6 3h3v1h-3zM0 4h2v1h-2zM5 4h3v1h-3zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h5v1h-5zM2 7h3v1h-3zM3 8h1v1h-1z"/></svg></i><div><strong>Use my mods and texture pack in any modpack that is free to download.</strong> You don't need to ask. Leave the files unchanged and let the pack download them from CurseForge or Modrinth.</div></li>
+        <li><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M8 1h2v1h-2zM7 2h3v1h-3zM6 3h3v1h-3zM0 4h2v1h-2zM5 4h3v1h-3zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h5v1h-5zM2 7h3v1h-3zM3 8h1v1h-1z"/></svg></i><div>Play with them, alone or with friends.</div></li>
+        <li><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M8 1h2v1h-2zM7 2h3v1h-3zM6 3h3v1h-3zM0 4h2v1h-2zM5 4h3v1h-3zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h5v1h-5zM2 7h3v1h-3zM3 8h1v1h-1z"/></svg></i><div>Show them in videos, streams, screenshots and reviews.</div></li>
+        <li><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M8 1h2v1h-2zM7 2h3v1h-3zM6 3h3v1h-3zM0 4h2v1h-2zM5 4h3v1h-3zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h5v1h-5zM2 7h3v1h-3zM3 8h1v1h-1z"/></svg></i><div>Make and share a resource pack that changes how a mod looks or sounds, without the mod's file or code in it.</div></li>
+      </ul>
+    </div>
   </section>
-  <section>
-    <h2>The small print</h2>
-    <p>Copyright 2026 JustJosh99. All rights reserved. If a download has its own licence file, that file counts for that version. Some early versions came with a different licence, and they keep it.</p>
-    <p>Other people's mods in my modpacks belong to their authors and keep their own licences. Everything is provided as it is, without a warranty.</p>
+  <section id="cant" class="stop no left" data-stop="2">
+    <div class="panel">
+      <h2>You can't</h2>
+      <ul class="rules">
+        <li class="key"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h2v1h-2zM7 1h2v1h-2zM1 2h3v1h-3zM6 2h3v1h-3zM2 3h6v1h-6zM3 4h4v1h-4zM3 5h4v1h-4zM2 6h6v1h-6zM1 7h3v1h-3zM6 7h3v1h-3zM1 8h2v1h-2zM7 8h2v1h-2z"/></svg></i><div><strong>Take one of my projects and make it your own.</strong> That includes a renamed or edited copy, and using my code, textures or art in your own project.</div></li>
+        <li><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h2v1h-2zM7 1h2v1h-2zM1 2h3v1h-3zM6 2h3v1h-3zM2 3h6v1h-6zM3 4h4v1h-4zM3 5h4v1h-4zM2 6h6v1h-6zM1 7h3v1h-3zM6 7h3v1h-3zM1 8h2v1h-2zM7 8h2v1h-2z"/></svg></i><div>Upload my files anywhere else.</div></li>
+        <li class="key"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h2v1h-2zM7 1h2v1h-2zM1 2h3v1h-3zM6 2h3v1h-3zM2 3h6v1h-6zM3 4h4v1h-4zM3 5h4v1h-4zM2 6h6v1h-6zM1 7h3v1h-3zM6 7h3v1h-3zM1 8h2v1h-2zM7 8h2v1h-2z"/></svg></i><div><strong>Sell anything of mine without a deal with me first.</strong> That includes paid downloads, paywalls and paid bundles.</div></li>
+      </ul>
+    </div>
+  </section>
+  <section id="sell" class="stop yes" data-stop="3">
+    <div class="panel">
+      <div class="ask"><i><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h4v1h-4zM1 1h8v1h-8zM1 2h3v1h-3zM6 2h3v1h-3zM0 3h3v1h-3zM4 3h2v1h-2zM7 3h3v1h-3zM0 4h3v1h-3zM4 4h6v1h-6zM0 5h3v1h-3zM4 5h6v1h-6zM0 6h3v1h-3zM4 6h2v1h-2zM7 6h3v1h-3zM1 7h3v1h-3zM6 7h3v1h-3zM1 8h8v1h-8zM3 9h4v1h-4z"/></svg></i><h2>Want to sell something?</h2></div>
+      <p>Ask me first. You need my written permission, and a percentage of the money goes to me. We agree on the percentage before you start.</p>
+      <p>Send me a message on <a href="https://www.curseforge.com/minecraft/mc-mods/village-standing">CurseForge</a>.</p>
+    </div>
+  </section>
+  <section id="small-print" class="stop left" data-stop="4">
+    <div class="panel">
+      <h2>The small print</h2>
+      <p>Copyright 2026 JustJosh99. All rights reserved. If a download has its own licence file, that file counts for that version. Some early versions came with a different licence, and they keep it.</p>
+      <p>Other people's mods in my modpacks belong to their authors and keep their own licences. Everything is provided as it is, without a warranty.</p>
+    </div>
   </section>
 </main>
-<footer><div class="wrap">
+<footer>
   <p>Last changed on 22 December 2026.</p>
   <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
-</div></footer>
+</footer>
 </body>
 </html>
